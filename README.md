@@ -2,7 +2,8 @@
 
 Upload a resume, paste a job description, and get a match score, matched and missing skills, and suggestions.
 
-<img width="959" height="560" alt="image" src="https://github.com/user-attachments/assets/218ad82c-7308-4c26-b7df-bfaa47c9ad6d" />
+<img width="959" height="568" alt="image" src="https://github.com/user-attachments/assets/000e5641-9562-465e-95f3-92bf99dcfd86" />
+
 
 
 ## Run
