@@ -11,6 +11,22 @@ Optional semantic matching (large download):
 
     pip install sentence-transformers
 
+## REST API
+
+    uvicorn api:app --reload
+
+Open http://127.0.0.1:8000/docs to try it.
+
+| Method | Path | Purpose |
+|---|---|---|
+| GET | /health | Check the server is running |
+| POST | /analyze | Score resume text against a job description |
+| GET | /history | Last 10 results |
+
+## Database
+
+Scores and matched and missing skills are saved in a local SQLite file, `history.db`. Resume text is not saved. There are no user accounts, so run it locally only.
+
 ## How the score works
 
 - 60% share of the job's listed skills found in the resume
@@ -27,5 +43,6 @@ If no known skill appears in the job description: 75% similarity, 25% headings.
 
 ## Test
 
-    pip install pytest
     pytest
+
+GitHub Actions runs the tests on every push.

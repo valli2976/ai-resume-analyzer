@@ -2,3 +2,7 @@ streamlit
 scikit-learn
 pypdf
 python-docx
+fastapi
+uvicorn
+httpx
+pytest
