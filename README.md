@@ -1,5 +1,7 @@
 # AI Resume Analyzer
 
+https://ai-resume-analyzer-awkvswcu3aubipyjkqx7s7.streamlit.app/
+
 Upload a resume, paste a job description, and get a match score, matched and missing skills, and suggestions.
 
 <img width="959" height="568" alt="image" src="https://github.com/user-attachments/assets/000e5641-9562-465e-95f3-92bf99dcfd86" />
